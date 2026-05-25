@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Design reference images & rendered screenshots (not required to run the prototype)
+uploads/
+screenshots/
+
+# Editor / tooling cruft
+node_modules/
+*.log
